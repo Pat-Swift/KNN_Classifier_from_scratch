@@ -3,6 +3,7 @@
 ## Project Overview
 
 This project implements a K-nearest neighbors classifier from scratch using Python and NumPy.
+This is another project from my Artificiall Intelligence w/ Machine Learning class.
 
 The classifier includes `fit()` and `predict()` methods and uses Euclidean distance to identify the nearest training samples. The predicted class is selected using a majority vote among the closest neighbors. :contentReference[oaicite:0]{index=0} :contentReference[oaicite:1]{index=1}
 
